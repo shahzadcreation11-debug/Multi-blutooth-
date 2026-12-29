@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Multi Blutooth</string>
+    <string name="cd_app_logo">Multi Blutooth logo</string>
+    <string name="nav_bluetooth">Bluetooth</string>
+    <string name="nav_devices">Devices</string>
+    <string name="cd_wallpaper">Dark basalt rocky mountain ambient background</string>
+    <string name="cd_bluetooth_status">Bluetooth status</string>
+    <string name="cd_devices_tab">Open Audio Studio devices</string>
+    <string name="cd_scan">Scan for Bluetooth devices</string>
+    <string name="cd_stop_scan">Stop scanning</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_mute">Mute device</string>
+    <string name="cd_unmute">Unmute device</string>
+    <string name="cd_settings">Device settings</string>
+    <string name="cd_disconnect">Disconnect device</string>
+    <string name="cd_pick_audio">Select audio track</string>
+    <string name="cd_close">Close</string>
+
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_paired">Paired</string>
+    <string name="status_available">Available</string>
+    <string name="status_active_route">Active Output</string>
+    <string name="status_standby_route">Standby Output</string>
+    <string name="status_bt_off">Bluetooth Off</string>
+    <string name="status_bt_unavailable">No Adapter</string>
+
+    <string name="section_connected">Connected</string>
+    <string name="section_paired">Paired Devices</string>
+    <string name="section_available">Nearby Available</string>
+
+    <string name="action_scan">Scan</string>
+    <string name="action_scanning">Scanning…</string>
+    <string name="action_pair">Pair</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_route">Route Audio</string>
+    <string name="action_enable_bt">Enable Bluetooth</string>
+    <string name="action_grant_permission">Allow Access</string>
+    <string name="action_system_bt">Bluetooth Settings</string>
+    <string name="action_select_track">Select Track</string>
+    <string name="action_clear_track">Clear Track</string>
+    <string name="action_group_play">Group Play</string>
+    <string name="action_individual_play">Individual</string>
+    <string name="action_reset_volume">Reset Levels</string>
+
+    <string name="label_volume">Volume</string>
+    <string name="label_output">Output</string>
+    <string name="label_gain">Channel Gain</string>
+    <string name="label_no_track">No Track Selected</string>
+    <string name="label_tap_to_pick">Tap to choose audio from device</string>
+    <string name="label_studio_title">Audio Studio</string>
+    <string name="label_bt_title">Bluetooth</string>
+    <string name="label_group_mode">Group Sync</string>
+    <string name="label_independent_mode">Per-Device Stream</string>
+    <string name="label_hardware_note">Hardware Output Notice</string>
+    <string name="label_hardware_note_body">Standard Android Bluetooth A2DP routes one hardware audio stream at a time unless your device manufacturer enables Dual Audio / LE Audio Auracast. Individual software volume gain and track assignments are preserved independently per device; use Group Play for unified output or select a device to switch the active hardware route.</string>
+    <string name="label_permission_title">Bluetooth Access Required</string>
+    <string name="label_permission_body">Grant Bluetooth discovery and connection permission to scan nearby headphones, earbuds, and speakers.</string>
+    <string name="label_bt_disabled_title">Bluetooth is Turned Off</string>
+    <string name="label_bt_disabled_body">Enable Bluetooth to discover, pair, and control your audio devices.</string>
+    <string name="label_no_devices_found">No devices discovered yet. Tap Scan to search nearby Bluetooth audio hardware.</string>
+    <string name="label_no_connected_title">No Connected Outputs</string>
+    <string name="label_no_connected_body">Open Bluetooth to pair or connect headphones, earbuds, or speakers. Phone speaker remains available for local testing.</string>
+    <string name="label_phone_speaker">Phone Speaker</string>
+    <string name="label_local_output">Local Fallback Output</string>
+</resources>

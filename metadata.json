@@ -1,0 +1,8 @@
+{
+  "name": "Multi Blutooth",
+  "description": "Connect, manage, and stream different audio tracks to multiple Bluetooth devices simultaneously with a futuristic interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
